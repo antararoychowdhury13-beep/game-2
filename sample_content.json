@@ -1,0 +1,61 @@
+{
+  "mandalas": [
+    {
+      "id": "mandala_01",
+      "number": 1,
+      "title": "The Gate of Agni",
+      "subtitle": "The Flame of Beginning",
+      "theme": "fire, attention, awakening",
+      "reviewStatus": "symbolic_placeholder",
+      "levels": [
+        "m1_l1_first_flame",
+        "m1_l2_copper_angle",
+        "m1_l3_ember_path",
+        "m1_l4_hidden_heat",
+        "m1_l5_agni_seal"
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "id": "m1_l1_first_flame",
+      "title": "The First Flame",
+      "puzzleType": "light_alignment",
+      "clueId": "clue_first_flame_01",
+      "hintIds": [
+        "hint_first_flame_01",
+        "hint_first_flame_02"
+      ],
+      "rewardCardId": "agni_intro_01",
+      "sceneName": "04_PuzzleRoom_Agni_01"
+    }
+  ],
+  "copy": {
+    "clue_first_flame_01": {
+      "text": "Light does not force the door. It finds the angle.",
+      "reviewStatus": "safe_original_game_copy"
+    },
+    "hint_first_flame_01": {
+      "text": "Watch where the light fades.",
+      "reviewStatus": "safe_original_game_copy"
+    },
+    "hint_first_flame_02": {
+      "text": "Turn each copper mirror until the beam continues forward.",
+      "reviewStatus": "safe_original_game_copy"
+    }
+  },
+  "wisdomCards": [
+    {
+      "id": "agni_intro_01",
+      "title": "Agni — The Inner Flame",
+      "shortText": "Fire begins the journey. In this realm, the flame represents attention and awakening.",
+      "deepText": "Placeholder pending Vedic/Sanskrit consultant review.",
+      "terms": [
+        "Agni",
+        "Jyoti"
+      ],
+      "reviewStatus": "pending_expert_review",
+      "containsDirectScripturalQuote": false
+    }
+  ]
+}
